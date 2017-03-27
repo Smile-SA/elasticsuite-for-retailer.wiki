@@ -91,3 +91,11 @@ With this fieldset, you are allowed to add **Special Opening Hours** :
  - Setting a day which is normally Closed as Open for a specific date (special opening).
 
 If you want to remove a special opening hours, just click on the recycle bin in front of it.
+
+## Updating a Retailer
+
+You can edit a previously created retailer and add or remove some elements.
+
+## Removing a Retailer
+
+You can remove a previously created retailer from the grid or by clicking the **Delete Retailer** button on the Retailer edit page.
