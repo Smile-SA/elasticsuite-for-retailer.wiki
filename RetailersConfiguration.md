@@ -23,4 +23,4 @@ Directions Url                        | Depend of the provider | The link to the
 
 This panel allows you to customize how retailers address are rendered in several different locations.
 
-This is identical to the way []Magento does render Customer's address](http://docs.magento.com/m2/ce/user_guide/customers/address-templates.html)
+This is identical to the way [Magento does render Customer's address](http://docs.magento.com/m2/ce/user_guide/customers/address-templates.html)
