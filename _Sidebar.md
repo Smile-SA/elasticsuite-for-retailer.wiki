@@ -5,8 +5,6 @@
   * [Manage Retailers](Retailers)
     * [Administration](RetailersAdministration)
     * [Configuration](RetailersConfiguration)
-  * [StoreLocator](StoreLocator)
-    * [Map Configuration](StoreLocatorMapConfiguration)
   * [Offers](Offers)
     * [Administration](OffersAdministration)
     * [Configuration](OffersConfiguration)
