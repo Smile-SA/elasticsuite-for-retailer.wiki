@@ -1,6 +1,4 @@
-# Retailers Configuration
-
-## Store Locator Configuration
+# Store Locator Configuration
 
 Store Locator Map configuration is editable via the Magento's store configuration.
 
