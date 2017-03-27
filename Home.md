@@ -6,7 +6,7 @@
     * [Module Install](ModuleInstall)
   * [Manage Retailers](Retailers)
     * [Administration](RetailersAdministration)
-    * [Configuration](RetailersConfiguration)
+    * [Store Locator Configuration](RetailersConfiguration)
   * [Offers](Offers)
     * [Administration](OffersAdministration)
     * [Configuration](OffersConfiguration)
