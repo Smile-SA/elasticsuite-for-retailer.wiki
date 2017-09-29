@@ -67,6 +67,19 @@ Contact Mail                             |             No | The email address of
 Show contact form                        |             No | When set to Yes, a link to a contact form for this retailer will be displayed in Front Office. The contact form is sent to the email address set as contact email.
 
 
+### Shipping
+
+This fieldset allows you to enable/disable the StoreDelivery feature for this retailer.
+
+This will only have effect if you plan to use StoreDelivery shipping method in your store. Please see [Store Delivery Configuration](StoreDeliveryConfiguration) for additional informations about this feature.
+
+![Store Delivery](static/retailer-store-delivery.png)
+
+Attribute                                |      Required  | Description
+-----------------------------------------|----------------|------------
+Allow Store Delivery                     |            Yes | When set to "Yes", this retailer will be available to choose for shipping address.
+
+
 ### Opening Hours
 
 This fieldset allows you to set the opening hours of the retailer
@@ -76,7 +89,6 @@ This fieldset allows you to set the opening hours of the retailer
 For each day of the week, you are able to set **none or several** opening periods.
 
 If you want to indicate that the retailer is closed on sunday, you just have to let this day empty.
-
 
 
 ### Special Opening Hours
